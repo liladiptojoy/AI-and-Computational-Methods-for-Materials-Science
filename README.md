@@ -69,7 +69,7 @@ scientific problems.
 
 | Computational Project | Implementation | Google Colab |
 |:---|:---|:---:|
-| AI and Computational Methods for Materials Science | Sequential, project-based computational study | <a href="https://colab.research.google.com/github/liladiptojoy/AI-and-Computational-Methods-for-Materials-Science/blob/main/AI_and_Computational_Methods_for_Materials_Science.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="165" /></a> |
+| AI and Computational Methods for Materials Science | Sequential, project-based computational study | <a href="https://colab.research.google.com/github/liladiptojoy/AI-and-Computational-Methods-for-Materials-Science/blob/main/AI_and_Computational_Methods_for_Materials_Science.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab" width="300" /></a> |
 
 The computational notebooks are organized sequentially, with successive
 implementations building upon shared datasets, scientific representations,
