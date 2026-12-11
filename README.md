@@ -34,6 +34,31 @@
 
 ---
 
+## Current Study Status — December 2026
+
+![Status](https://img.shields.io/badge/Status-Temporarily_Paused-yellow)
+
+Active development of this project is temporarily paused as I prioritize strengthening my mathematical foundations, algorithmic understanding, and independent problem-solving skills.
+
+My current priorities through July 2027 are:
+
+- Mathematical foundations and algorithmic problem-solving, progressing toward Graph Neural Networks (GNNs).
+- CUDA C++, GPU architecture, and high-performance scientific computing.
+- IELTS preparation.
+
+This transition reflects a deliberate shift from broad library-based learning toward deeper mathematical and computational understanding.
+
+All existing implementations and documentation remain available. Further development is planned after strengthening the foundational skills required for independent computational materials science research.
+
+### Active Complementary Studies
+
+- [Deep-ML — Mathematical and Algorithmic Foundations](https://github.com/liladiptojoy/deep-ml)
+- [CUDA C++ for HPC](https://github.com/liladiptojoy/CUDA-CPP-for-HPC)
+- [Deep-ML Learning Paths](https://www.deep-ml.com/paths)
+
+**Long-Term Academic Goal:** Fall 2028 MS/PhD in AI-driven Computational Materials Science, USA.
+
+---
 ## Overview
 
 This repository documents an ongoing independent, project-based study
@@ -203,8 +228,9 @@ generalization, and computational efficiency.
 ---
 
 ## Reproducibility and Evaluation
+The study is currently incomplete and temporarily paused. All existing computational results remain available within their original methodological scope.
 
-The experimental design incorporates methodological controls intended
+<!-- The experimental design incorporates methodological controls intended
 to support transparent, consistent, and reproducible computational
 investigation.
 
@@ -223,7 +249,7 @@ their corresponding experimental scope, and successful runtime
 execution is not treated as evidence of scientific validity.
 
 Final held-out evaluation, complete workflow verification, and
-validation against real-material data have not yet been established.
+validation against real-material data have not yet been established.-->
 
 ---
 
