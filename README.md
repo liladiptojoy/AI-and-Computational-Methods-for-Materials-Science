@@ -15,59 +15,119 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=Status&message=Temporarily%20Paused&color=F59E0B&style=flat-square" alt="Project Status"/>
+
+  <!-- TEMPORARY STATUS BADGE -->
+
+  <img src="https://img.shields.io/static/v1?label=Status&message=Temporarily%20Paused&color=F59E0B&style=flat-square" alt="Project Status" />
+
+  <!--
+  ACTIVE STATUS BADGE — Restore when development resumes.
+
+  <img src="https://img.shields.io/static/v1?label=Status&message=Ongoing%20Independent%20Study&color=1D4ED8&style=flat-square" alt="Project Status" />
+  -->
+
   <img src="https://img.shields.io/badge/Methodology-Project--Based_Learning-0F766E?style=flat-square" alt="Methodology" />
+
 </p>
 
 <p align="center">
-  <b>Scientific Machine Learning · Materials Informatics · Atomistic Modeling · AI for Science</b>
+  <b>
+    Scientific Machine Learning · Materials Informatics ·
+    Atomistic Modeling · AI for Science
+  </b>
 </p>
 
 <p align="center">
+  <a href="#current-study-status">Status</a> ·
   <a href="#overview">Overview</a> ·
   <a href="#computational-notebooks">Notebooks</a> ·
   <a href="#computational-frameworks">Frameworks</a> ·
+  <a href="#dataset">Dataset</a> ·
   <a href="#computational-methodology">Methodology</a> ·
   <a href="#reproducibility-and-evaluation">Evaluation</a> ·
-  <a href="#research-direction">Research Direction</a>
+  <a href="#research-direction">Research Direction</a> ·
+  <a href="#complementary-study-in-high-performance-computing">HPC</a>
 </p>
 
 ---
 
-## Current Study Status — December 2026
+<!-- TEMPORARY_STATUS_START -->
 
-![Status](https://img.shields.io/badge/Status-Temporarily_Paused-yellow)
+## Current Study Status
 
-Active development of this project is temporarily paused as I prioritize strengthening my mathematical foundations, algorithmic understanding, and independent problem-solving skills.
+> **Status:** Temporarily Paused  
+> **Since:** December 2026  
+> **Planned Review:** July 2027
 
-My current priorities through July 2027 are:
+Active development of this project is temporarily paused to prioritize
+mathematical foundations, algorithmic understanding, and independent
+problem-solving skills.
 
-- Mathematical foundations and algorithmic problem-solving, progressing toward Graph Neural Networks (GNNs).
-- CUDA C++, GPU architecture, and high-performance scientific computing.
-- IELTS preparation.
+This decision reflects a deliberate transition from broad library-based
+learning toward deeper mathematical and computational competence.
 
-This transition reflects a deliberate shift from broad library-based learning toward deeper mathematical and computational understanding.
+### Current Learning Priorities
 
-All existing implementations and documentation remain available. Further development is planned after strengthening the foundational skills required for independent computational materials science research.
+| Focus Area | Learning Objective | Priority |
+|:---|:---|:---|
+| **Deep-ML** | Mathematical foundations, algorithmic implementation, and independent problem-solving through GNNs | Primary |
+| **CUDA C++ for HPC** | GPU architecture, parallel algorithms, and high-performance scientific computing | Complementary |
+| **IELTS** | English proficiency and graduate admission preparation | Academic Preparation |
+
+All existing implementations, computational notebooks, datasets,
+and documentation remain available.
+
+Further development will be reconsidered after July 2027,
+based on progress in the foundational skills required for
+independent computational materials science research.
 
 ### Active Complementary Studies
 
-- [Deep-ML — Mathematical and Algorithmic Foundations](https://github.com/liladiptojoy/deep-ml)
-- [CUDA C++ for HPC](https://github.com/liladiptojoy/CUDA-CPP-for-HPC)
-- [Deep-ML Learning Paths](https://www.deep-ml.com/paths)
+[![Deep-ML Repository](https://img.shields.io/badge/Deep--ML-Repository-2EA44F?style=for-the-badge&logo=github)](https://github.com/liladiptojoy/deep-ml)
 
-**Long-Term Academic Goal:** Fall 2028 MS/PhD in AI-driven Computational Materials Science, USA.
+[![Learning Paths](https://img.shields.io/badge/Deep--ML-Learning_Paths-2563EB?style=for-the-badge)](https://www.deep-ml.com/paths)
+
+[![My Profile](https://img.shields.io/badge/My-Deep--ML_Profile-6366F1?style=for-the-badge)](https://www.deep-ml.com/profile/K0pV9m0PxeUVfOvogrfTH6QQQ4G2)
+
+[![CUDA C++ for HPC](https://img.shields.io/badge/CUDA_C++-HPC_Repository-76B900?style=for-the-badge&logo=nvidia&logoColor=white)](https://github.com/liladiptojoy/CUDA-CPP-for-HPC)
+
+**Long-Term Academic Goal:** MS/PhD in AI-driven Computational
+Materials Science, United States — Fall 2028.
+
+<!-- TEMPORARY_STATUS_END -->
 
 ---
+
 ## Overview
+
 This repository documents an independent, project-based study
 of computational methods at the intersection of materials science,
 scientific computing, and artificial intelligence.
 
-Active development is temporarily paused to strengthen mathematical
-foundations, algorithmic understanding, and independent
-problem-solving skills.
-<!--This repository documents an ongoing independent, project-based study
+My academic background in Materials Science and Engineering at the
+University of Rajshahi, complemented by over two years of experimental
+research in biopolymers, engineered nanomaterials, and functional polymer
+composites, motivates my transition toward computational approaches to
+understanding composition–structure–property relationships.
+
+The study is organized around a systematic investigation of 51 scientific
+libraries and frameworks within a shared materials-oriented computational
+environment.
+
+Rather than approaching these frameworks as isolated software packages,
+the study follows a sequential, project-based methodology emphasizing
+mathematical foundations, algorithmic mechanisms, numerical behavior,
+scientific representations, and cross-framework integration.
+
+The objective is to develop the ability not only to apply established
+computational methods, but also to understand their underlying
+principles, critically evaluate their assumptions, and adapt them to
+scientific problems.
+
+<!--
+PREVIOUS ACTIVE-STUDY OVERVIEW
+
+This repository documents an ongoing independent, project-based study
 of computational methods at the intersection of materials science,
 scientific computing, and artificial intelligence.
 
@@ -92,7 +152,8 @@ scientific representations, and cross-framework integration.
 The objective is to develop the ability not only to apply established
 computational methods, but also to understand their underlying
 principles, critically evaluate their assumptions, and adapt them to
-scientific problems.-->
+scientific problems.
+-->
 
 ---
 
@@ -106,21 +167,32 @@ The computational notebooks are organized sequentially, with successive
 implementations building upon shared datasets, scientific representations,
 experimental configurations, and intermediate computational artifacts.
 
-Existing computational notebooks and implementations are preserved for reference, reproducibility, and future development. Further implementations are temporarily paused.
-<!--Implementations are documented progressively as the study develops.-->
+Existing computational notebooks and implementations are preserved
+for inspection, reference, reproducibility, and future development.
+
+The available notebook represents documented progress to date rather
+than the completion of the entire planned study.
+
+<!--
+ACTIVE DEVELOPMENT WORDING
+
+Implementations are documented progressively as the study develops.
+-->
 
 ### Execution Instructions
 
 1. Open the notebook using the **Open in Colab** button.
 2. Navigate to **Runtime → Change runtime type**.
 3. Select an available NVIDIA GPU, such as the T4, for GPU-dependent computations.
-4. Verify GPU availability using `nvidia-smi` and execute the environment configuration cell.
-5. Follow the dependency installation and compatibility instructions provided within the notebook.
-6. Execute the computational cells sequentially, preserving the datasets and intermediate artifacts required by subsequent modules.
-7. Examine the computational outputs, numerical verification checks, and model evaluation results where applicable.
+4. Verify GPU availability using `nvidia-smi` where applicable.
+5. Execute the environment configuration cell.
+6. Follow the dependency installation and compatibility instructions provided within the notebook.
+7. Execute the computational cells sequentially, preserving the datasets and intermediate artifacts required by subsequent modules.
+8. Examine the computational outputs, numerical verification checks, and model evaluation results where applicable.
 
-Execution of selected computational methods depends on compatible software
-environments, available hardware, and external backend requirements.
+Execution of selected computational methods depends on compatible
+software environments, available hardware, and external backend
+requirements.
 
 ---
 
@@ -144,6 +216,12 @@ feature engineering, statistical learning, and scientific visualization.
 
 ### Planned Computational Study
 
+<!--
+ACTIVE DEVELOPMENT HEADING
+
+### Ongoing Computational Study
+-->
+
 <p align="left">
   <img src="https://img.shields.io/badge/XGBoost-006600?style=for-the-badge" alt="XGBoost" />
   <img src="https://img.shields.io/badge/LightGBM-228B22?style=for-the-badge" alt="LightGBM" />
@@ -166,15 +244,22 @@ feature engineering, statistical learning, and scientific visualization.
   <img src="https://img.shields.io/badge/Scientific_Workflows-334155?style=for-the-badge" alt="Scientific Workflows" />
 </p>
 
-The remaining 44 frameworks represent the planned scope of
-future computational studies. Further investigation will resume
-after strengthening the mathematical and algorithmic foundations
-required for independent scientific research.
-<!--The remaining 44 frameworks constitute the scope of my ongoing
+The remaining 44 frameworks represent the planned scope of future
+computational studies rather than completed implementations.
+
+Their sequence connects statistical learning, differentiable computation,
+materials representations, scientific optimization, physics-aware
+modeling, and computational research infrastructure.
+
+<!--
+ACTIVE DEVELOPMENT WORDING
+
+The remaining 44 frameworks constitute the scope of my ongoing
 independent study. Their sequence connects statistical learning,
 differentiable computation, materials representations, scientific
 optimization, physics-aware modeling, and computational research
-infrastructure.-->
+infrastructure.
+-->
 
 ### Sequential Study Structure
 
@@ -192,13 +277,21 @@ infrastructure.-->
 | **33–39** | Foundation Models and Language Modeling | Tokenizers, Datasets, Transformers, Accelerate, bitsandbytes, PEFT, TRL |
 | **40–42** | Scientific Knowledge Retrieval and RAG | PyMuPDF, Sentence Transformers, FAISS |
 | **43–51** | Scientific Software and Research Automation | pytest, Pydantic, HTTPX, FastAPI, MCP SDK, LangChain, LangGraph, LangSmith, Prefect |
-**Study Scope:** Frameworks 01–07 represent my existing
-computational foundation, while frameworks 08–51 are reserved
-for future systematic investigation.
 
-<!--**Study Scope:** Frameworks 01–07 constitute my existing computational
+**Study Scope:** Frameworks 01–07 represent my existing computational
+foundation, while frameworks 08–51 define the planned scope of future
+systematic investigation.
+
+The inclusion of a library or framework does not imply completed
+implementation, independent verification, or established proficiency.
+
+<!--
+ACTIVE DEVELOPMENT WORDING
+
+**Study Scope:** Frameworks 01–07 constitute my existing computational
 foundation, while frameworks 08–51 are the subject of ongoing
-systematic investigation.-->
+systematic investigation.
+-->
 
 ---
 
@@ -212,13 +305,23 @@ synthetic property targets, and controlled data corruption.
 The dataset supports methodological investigation rather than
 experimentally validated or first-principles materials prediction.
 
+Its purpose is to provide a shared computational environment for
+investigating algorithmic behavior, scientific representations,
+numerical methods, and machine learning workflows.
+
+The use of synthetic data does not establish physical accuracy or
+generalization to experimentally observed materials.
+
 ---
 
 ## Computational Methodology
 
-The study investigates computational methods through the relationship
+The methodological framework is organized around the relationship
 between mathematical formulation, algorithmic implementation,
 numerical behavior, and scientific applicability.
+
+The following table describes the overall scope of investigation,
+including both existing foundational work and planned studies.
 
 | Methodological Domain | Scope of Investigation |
 |:---|:---|
@@ -230,25 +333,44 @@ numerical behavior, and scientific applicability.
 | **Uncertainty and Scientific Optimization** | Gaussian processes, predictive uncertainty, Bayesian optimization, and active learning |
 | **Scientific AI and Research Infrastructure** | Foundation models, knowledge retrieval, structured model serving, software verification, and workflow orchestration |
 
-Selected investigations incorporate mathematical derivations,
-practical implementations, analytical comparisons, finite-difference
-verification, reference baselines, and computational diagnostics.
+Where applicable, the methodological design incorporates mathematical
+derivations, practical implementations, analytical comparisons,
+finite-difference verification, reference baselines, and computational
+diagnostics.
+
+The available computational notebooks should be consulted for the
+actual implementation and verification status of individual methods.
 
 The emphasis is on developing an understanding of why computational
 methods work, how their assumptions influence scientific outcomes,
 and how their implementations affect numerical accuracy, stability,
 generalization, and computational efficiency.
 
+<!--
+PREVIOUS METHODOLOGY WORDING
+
+The study investigates computational methods through the relationship
+between mathematical formulation, algorithmic implementation,
+numerical behavior, and scientific applicability.
+
+Selected investigations incorporate mathematical derivations,
+practical implementations, analytical comparisons, finite-difference
+verification, reference baselines, and computational diagnostics.
+-->
+
 ---
 
 ## Reproducibility and Evaluation
-The study is currently incomplete and temporarily paused. All existing computational results remain available within their original methodological scope.
 
-<!-- The experimental design incorporates methodological controls intended
-to support transparent, consistent, and reproducible computational
-investigation.
+The experimental design is intended to support transparent,
+consistent, and reproducible computational investigation.
 
-| Principle | Computational Practice |
+Existing computational results should be interpreted within their
+original methodological scope.
+
+### Reproducibility and Evaluation Principles
+
+| Principle | Intended Computational Practice |
 |:---|:---|
 | **Data Provenance** | Programmatic data generation, metadata, integrity manifests, and traceable computational artifacts |
 | **Experimental Consistency** | Controlled random seeds, documented dependencies, and preserved experimental configurations |
@@ -258,12 +380,30 @@ investigation.
 | **Comparative Evaluation** | Matched experimental configurations, reference baselines, and performance diagnostics |
 | **Scientific Transparency** | Documentation of computational failures, numerical limitations, hardware constraints, and verification status |
 
+These principles represent the intended methodological approach and
+do not imply that every procedure has been fully implemented or verified.
+
+### Scientific Limitations and Validation Status
+
+- The dataset is synthetic and is intended for methodological investigation.
+- Existing results do not establish experimentally validated materials property prediction.
+- Complete workflow verification has not yet been established.
+- Final held-out evaluation remains incomplete.
+- Validation against real-material data remains a future objective.
+
+Successful code execution is not treated as evidence of numerical
+correctness or scientific validity.
+
+<!--
+PREVIOUS ACTIVE-STUDY EVALUATION
+
 The study remains ongoing. Computational results are interpreted within
 their corresponding experimental scope, and successful runtime
 execution is not treated as evidence of scientific validity.
 
 Final held-out evaluation, complete workflow verification, and
-validation against real-material data have not yet been established.-->
+validation against real-material data have not yet been established.
+-->
 
 ---
 
@@ -301,9 +441,9 @@ understanding, prediction, and discovery.
   <img src="https://img.shields.io/badge/Parallel_Computing-334155?style=for-the-badge" alt="Parallel Computing" />
 </p>
 
-In parallel with this study, I am investigating CUDA C++, parallel
-numerical algorithms, GPU architecture, memory hierarchies, and
-hardware-aware computational optimization.
+My complementary study in high-performance computing focuses on
+developing an understanding of CUDA C++, parallel numerical algorithms,
+GPU architecture, memory hierarchies, and efficient scientific computation.
 
 **Related Repository:**
 
@@ -312,6 +452,15 @@ hardware-aware computational optimization.
 Together, these complementary studies connect the mathematical and
 algorithmic foundations of scientific learning with the efficient
 implementation of numerical computation.
+
+<!--
+TEMPORARY DEVELOPMENT WORDING
+
+While the main computational study is temporarily paused,
+I continue to develop my understanding of CUDA C++, parallel
+numerical algorithms, GPU architecture, memory hierarchies,
+and high-performance scientific computing.
+-->
 
 ---
 
