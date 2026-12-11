@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Ongoing_Independent_Study-1D4ED8?style=flat-square" alt="Study Status" />
+  <img src="https://img.shields.io/static/v1?label=Status&message=Temporarily%20Paused&color=F59E0B&style=flat-square" alt="Project Status"/>
   <img src="https://img.shields.io/badge/Methodology-Project--Based_Learning-0F766E?style=flat-square" alt="Methodology" />
 </p>
 
@@ -60,8 +60,14 @@ All existing implementations and documentation remain available. Further develop
 
 ---
 ## Overview
+This repository documents an independent, project-based study
+of computational methods at the intersection of materials science,
+scientific computing, and artificial intelligence.
 
-This repository documents an ongoing independent, project-based study
+Active development is temporarily paused to strengthen mathematical
+foundations, algorithmic understanding, and independent
+problem-solving skills.
+<!--This repository documents an ongoing independent, project-based study
 of computational methods at the intersection of materials science,
 scientific computing, and artificial intelligence.
 
@@ -86,7 +92,7 @@ scientific representations, and cross-framework integration.
 The objective is to develop the ability not only to apply established
 computational methods, but also to understand their underlying
 principles, critically evaluate their assumptions, and adapt them to
-scientific problems.
+scientific problems.-->
 
 ---
 
@@ -100,7 +106,8 @@ The computational notebooks are organized sequentially, with successive
 implementations building upon shared datasets, scientific representations,
 experimental configurations, and intermediate computational artifacts.
 
-Implementations are documented progressively as the study develops.
+Existing computational notebooks and implementations are preserved for reference, reproducibility, and future development. Further implementations are temporarily paused.
+<!--Implementations are documented progressively as the study develops.-->
 
 ### Execution Instructions
 
@@ -135,7 +142,7 @@ These seven libraries constitute my existing computational foundation
 in numerical analysis, scientific mathematics, data processing,
 feature engineering, statistical learning, and scientific visualization.
 
-### Ongoing Computational Study
+### Planned Computational Study
 
 <p align="left">
   <img src="https://img.shields.io/badge/XGBoost-006600?style=for-the-badge" alt="XGBoost" />
@@ -159,11 +166,15 @@ feature engineering, statistical learning, and scientific visualization.
   <img src="https://img.shields.io/badge/Scientific_Workflows-334155?style=for-the-badge" alt="Scientific Workflows" />
 </p>
 
-The remaining 44 frameworks constitute the scope of my ongoing
+The remaining 44 frameworks represent the planned scope of
+future computational studies. Further investigation will resume
+after strengthening the mathematical and algorithmic foundations
+required for independent scientific research.
+<!--The remaining 44 frameworks constitute the scope of my ongoing
 independent study. Their sequence connects statistical learning,
 differentiable computation, materials representations, scientific
 optimization, physics-aware modeling, and computational research
-infrastructure.
+infrastructure.-->
 
 ### Sequential Study Structure
 
@@ -181,10 +192,13 @@ infrastructure.
 | **33–39** | Foundation Models and Language Modeling | Tokenizers, Datasets, Transformers, Accelerate, bitsandbytes, PEFT, TRL |
 | **40–42** | Scientific Knowledge Retrieval and RAG | PyMuPDF, Sentence Transformers, FAISS |
 | **43–51** | Scientific Software and Research Automation | pytest, Pydantic, HTTPX, FastAPI, MCP SDK, LangChain, LangGraph, LangSmith, Prefect |
+**Study Scope:** Frameworks 01–07 represent my existing
+computational foundation, while frameworks 08–51 are reserved
+for future systematic investigation.
 
-**Study Scope:** Frameworks 01–07 constitute my existing computational
+<!--**Study Scope:** Frameworks 01–07 constitute my existing computational
 foundation, while frameworks 08–51 are the subject of ongoing
-systematic investigation.
+systematic investigation.-->
 
 ---
 
